@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{AC86C6B8-E2A2-429C-B72E-B189A71F478E}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>TripleCrone</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>TripleCrone</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets">
+    <Import Project="settings\Project.props" />
+  </ImportGroup>
+  <ItemGroup>
+    <None Include="..\build.ps1" />
+    <None Include="data\fonts\FontAwesome-LICENSE.txt" />
+    <None Include="data\fonts\Inter-685.ttf" />
+    <None Include="data\fonts\Inter-Medium.ttf" />
+    <None Include="data\fonts\Inter-OFL.txt" />
+    <None Include="data\fonts\Inter-Regular.ttf" />
+    <None Include="data\fonts\fa-solid-900.ttf" />
+    <None Include="data\model\figure.mesh" />
+    <None Include="settings\Project.props" />
+    <None Include="..\thirdparty\imgui\LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="data\assets.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data\oni.hpp" />
+    <ClInclude Include="data\oni_dx11.hpp" />
+    <ClInclude Include="data\oni_frames.hpp" />
+    <ClInclude Include="headers\figure.hpp" />
+    <ClInclude Include="headers\frost.hpp" />
+    <ClInclude Include="headers\mesh.hpp" />
+    <ClInclude Include="headers\render.hpp" />
+    <ClInclude Include="headers\screen.hpp" />
+    <ClInclude Include="settings\cards.hpp" />
+    <ClInclude Include="settings\layout.hpp" />
+    <ClInclude Include="tests\replay.hpp" />
+    <ClInclude Include="widgets\controls.hpp" />
+    <ClInclude Include="widgets\draw.hpp" />
+    <ClInclude Include="widgets\motion.hpp" />
+    <ClInclude Include="..\thirdparty\imgui\imconfig.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="..\thirdparty\imgui\imgui_internal.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_textedit.h" />
+    <ClInclude Include="..\thirdparty\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gui.cpp" />
+    <ClCompile Include="helpers\render.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="..\thirdparty\imgui\imgui.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_draw.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_dx11.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_impl_win32.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_tables.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+    <ClCompile Include="..\thirdparty\imgui\imgui_widgets.cpp">
+      <WarningLevel>Level3</WarningLevel>
+    </ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

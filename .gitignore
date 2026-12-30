@@ -1,0 +1,35 @@
+# Build output and files of the editors
+/bin/
+/build/
+/out/
+/work/
+.vs/
+.vscode/
+.idea/
+Debug/
+Release/
+x64/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+*.user
+*.suo
+*.VC.db
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.log
+imgui.ini
+.DS_Store
+Thumbs.db
+
+# Local configuration and signing material
+.env*
+*.local.*
+*.key
+*.pem
+*.pfx
+*.p12
